@@ -1,0 +1,23 @@
+driver,team,grid,quali_gap_pct,practice_gap_pct,team_points_last5,car_family,A_p_win,A_p_podium,A_p_top10,A_p_dnf,A_exp_pos,A_range80,B_pos,Bsim_p_top10,Bsim_exp_pos,real_finish
+Lando Norris,McLaren,1,0.0,0.25,21.6,top,0.131,0.361,0.774,0.218,7.2,1-8,1,0.788,6.7,3
+Kimi Antonelli,Mercedes,2,0.01,0.0,28.0,top,0.201,0.523,0.888,0.109,5.0,1-7,2,0.862,5.9,1
+Max Verstappen,Red Bull,3,0.15,0.4,16.0,top,0.094,0.291,0.855,0.113,6.6,1-9,3,0.848,6.3,2
+Lewis Hamilton,Ferrari,4,0.21,1.09,24.4,top,0.103,0.317,0.907,0.06,5.9,1-9,4,0.874,6.1,DNF
+Charles Leclerc,Ferrari,5,0.21,0.18,24.4,top,0.13,0.39,0.924,0.061,5.3,1-8,5,0.847,6.6,4
+George Russell,Mercedes,6,0.35,0.76,28.0,top,0.103,0.325,0.861,0.115,6.4,1-9,6,0.765,7.7,5
+Oscar Piastri,McLaren,7,0.51,0.2,21.6,top,0.079,0.245,0.757,0.21,8.1,1-9,7,0.628,9.6,8
+Liam Lawson,Red Bull,8,0.54,1.19,16.0,top,0.044,0.156,0.751,0.11,8.3,2-11,8,0.663,8.9,6
+Franco Colapinto,Alpine,9,1.18,1.67,2.6,midfield,0.019,0.066,0.532,0.065,10.2,4-14,9,0.653,8.9,7
+Arvid Lindblad,Racing Bulls,10,1.33,1.18,5.2,midfield,0.023,0.079,0.56,0.112,10.2,4-13,10,0.545,10.1,9
+Nico Hülkenberg,Audi,11,1.52,1.22,2.8,unreliable,0.016,0.055,0.434,0.212,11.7,4-14,11,0.438,11.5,10
+Gabriel Bortoleto,Audi,12,1.7,1.61,2.8,unreliable,0.014,0.047,0.367,0.207,12.2,5-15,12,0.376,12.1,13
+Esteban Ocon,Haas,13,2.01,1.76,0.0,unreliable,0.009,0.035,0.298,0.204,12.9,6-16,13,0.331,12.7,11
+Pierre Gasly,Alpine,14,2.1,2.33,2.6,midfield,0.01,0.03,0.298,0.06,12.2,7-16,14,0.355,11.7,12
+Yuki Tsunoda,Racing Bulls,15,2.46,1.91,5.2,midfield,0.01,0.034,0.31,0.116,12.4,6-16,15,0.273,12.9,14
+Alexander Albon,Williams,16,3.79,4.46,0.0,midfield,0.002,0.006,0.068,0.164,16.1,11-19,16,0.223,13.8,15
+Fernando Alonso,Aston Martin,17,3.88,2.4,0.4,unreliable,0.003,0.009,0.092,0.46,16.7,9-18,17,0.117,16.6,17
+Sergio Pérez,Cadillac,18,4.45,3.93,0.0,unreliable,0.001,0.003,0.04,0.51,18.2,11-19,18,0.085,17.3,DNF
+Valtteri Bottas,Cadillac,19,5.0,4.17,0.0,unreliable,0.0,0.003,0.031,0.514,18.6,12-19,19,0.078,17.5,18
+Carlos Sainz Jr.,Williams,20,3.8,2.87,0.0,midfield,0.003,0.01,0.094,0.156,15.5,10-18,20,0.112,15.5,DNF
+Lance Stroll,Aston Martin,21,5.0,2.99,0.4,unreliable,0.001,0.004,0.051,0.455,17.8,11-19,21,0.061,17.9,DNF
+Oliver Bearman,Haas,22,5.0,1.81,0.0,unreliable,0.002,0.01,0.103,0.204,15.5,10-18,22,0.076,16.6,16

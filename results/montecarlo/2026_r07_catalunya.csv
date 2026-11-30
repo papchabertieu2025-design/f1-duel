@@ -1,0 +1,23 @@
+driver,team,grid,quali_gap_pct,practice_gap_pct,team_points_last5,car_family,A_p_win,A_p_podium,A_p_top10,A_p_dnf,A_exp_pos,A_range80,B_pos,Bsim_p_top10,Bsim_exp_pos,real_finish
+George Russell,Mercedes,1,0.0,0.01,33.4,top,0.286,0.651,0.882,0.118,4.5,1-5,1,0.871,5.6,2
+Lewis Hamilton,Ferrari,2,0.09,1.27,22.0,top,0.107,0.333,0.909,0.068,5.8,1-9,2,0.908,5.3,1
+Kimi Antonelli,Mercedes,3,0.43,0.78,33.4,top,0.173,0.492,0.878,0.117,5.4,1-7,3,0.841,6.5,16
+Lando Norris,McLaren,4,0.43,0.0,16.6,top,0.096,0.317,0.817,0.164,7.1,1-8,4,0.769,7.7,3
+Max Verstappen,Red Bull,5,0.46,1.19,11.6,unreliable,0.047,0.166,0.686,0.221,9.4,2-11,5,0.695,8.9,4
+Isack Hadjar,Red Bull,6,0.53,1.65,11.6,unreliable,0.034,0.125,0.64,0.219,10.0,3-12,6,0.665,9.3,6
+Oscar Piastri,McLaren,7,0.55,0.08,16.6,top,0.072,0.245,0.784,0.168,7.8,2-10,7,0.666,9.1,5
+Liam Lawson,Racing Bulls,8,1.21,2.04,6.4,midfield,0.02,0.075,0.528,0.116,10.5,4-14,8,0.654,9.0,8
+Nico Hülkenberg,Audi,9,1.46,2.0,0.0,midfield,0.012,0.052,0.412,0.119,11.6,5-15,9,0.586,9.8,DNF
+Charles Leclerc,Ferrari,10,0.81,0.49,22.0,top,0.07,0.238,0.866,0.063,6.7,2-10,10,0.571,9.8,15
+Arvid Lindblad,Racing Bulls,11,1.55,1.31,6.4,midfield,0.023,0.072,0.533,0.114,10.5,4-14,11,0.483,10.9,9
+Gabriel Bortoleto,Audi,12,1.77,1.57,0.0,midfield,0.01,0.044,0.375,0.117,11.9,5-15,12,0.421,11.5,11
+Franco Colapinto,Alpine,13,2.02,2.15,7.8,midfield,0.013,0.05,0.407,0.07,11.4,5-15,13,0.382,11.6,10
+Pierre Gasly,Alpine,14,2.12,2.43,7.8,midfield,0.01,0.039,0.353,0.068,11.9,6-16,14,0.328,12.3,7
+Oliver Bearman,Haas,15,2.29,2.01,2.8,midfield,0.009,0.031,0.269,0.164,13.3,6-16,15,0.248,13.7,17
+Carlos Sainz Jr.,Williams,16,2.95,2.11,2.2,midfield,0.006,0.026,0.246,0.065,13.1,7-17,16,0.24,13.5,12
+Esteban Ocon,Haas,17,3.21,2.8,2.8,midfield,0.004,0.017,0.158,0.164,14.7,8-18,17,0.177,14.7,13
+Alexander Albon,Williams,18,3.68,3.96,2.2,midfield,0.002,0.011,0.095,0.066,15.5,10-19,18,0.177,14.4,DNF
+Sergio Pérez,Cadillac,19,3.84,4.33,0.0,unreliable,0.001,0.005,0.051,0.309,17.5,11-19,19,0.103,16.7,14
+Valtteri Bottas,Cadillac,20,4.12,3.71,0.0,unreliable,0.002,0.006,0.055,0.311,17.4,11-19,20,0.09,17.1,DNF
+Lance Stroll,Aston Martin,21,5.0,5.0,0.2,unreliable,0.001,0.003,0.027,0.364,18.6,13-20,21,0.07,17.7,DNF
+Fernando Alonso,Aston Martin,22,5.0,5.0,0.2,unreliable,0.001,0.002,0.028,0.369,18.7,13-20,22,0.056,18.1,DNF

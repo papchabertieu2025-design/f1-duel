@@ -1,0 +1,23 @@
+driver,team,grid,quali_gap_pct,practice_gap_pct,team_points_last5,car_family,A_p_win,A_p_podium,A_p_top10,A_p_dnf,A_exp_pos,A_range80,B_pos,Bsim_p_top10,Bsim_exp_pos,real_finish
+Lewis Hamilton,Ferrari,1,0.0,0.6,23.0,top,0.121,0.353,0.866,0.113,6.2,1-8,1,0.87,5.6,2
+George Russell,Mercedes,2,0.01,0.43,26.8,top,0.149,0.423,0.923,0.063,5.2,1-8,2,0.907,5.3,6
+Charles Leclerc,Ferrari,3,0.16,0.15,23.0,top,0.127,0.367,0.866,0.113,6.2,1-9,3,0.838,6.6,4
+Kimi Antonelli,Mercedes,4,0.25,0.0,26.8,top,0.149,0.425,0.92,0.061,5.2,1-8,4,0.866,6.3,3
+Max Verstappen,Red Bull,5,0.23,0.45,28.6,top,0.122,0.366,0.907,0.064,5.7,1-9,5,0.828,6.8,1
+Lando Norris,McLaren,6,0.28,0.0,13.4,midfield,0.073,0.223,0.799,0.107,7.6,2-11,6,0.744,8.1,5
+Isack Hadjar,Red Bull,7,0.5,0.66,28.6,top,0.095,0.289,0.883,0.064,6.3,1-10,7,0.749,7.9,9
+Arvid Lindblad,Racing Bulls,8,0.79,0.69,4.6,midfield,0.032,0.104,0.616,0.067,9.4,3-13,8,0.682,8.5,DNF
+Pierre Gasly,Alpine,9,0.84,1.04,1.4,midfield,0.022,0.068,0.438,0.166,11.5,4-15,9,0.55,10.3,17
+Nico Hülkenberg,Audi,10,1.04,1.24,1.0,midfield,0.016,0.057,0.395,0.157,11.9,5-15,10,0.496,10.8,14
+Franco Colapinto,Alpine,11,1.47,1.36,1.4,midfield,0.01,0.042,0.331,0.164,12.5,5-16,11,0.416,11.6,15
+Oscar Piastri,McLaren,12,1.48,0.25,13.4,midfield,0.03,0.102,0.61,0.113,9.7,3-13,12,0.406,11.4,13
+Gabriel Bortoleto,Audi,13,1.52,3.32,1.0,midfield,0.004,0.016,0.152,0.165,15.0,9-18,13,0.324,12.6,8
+Oliver Bearman,Haas,14,2.05,1.61,1.2,midfield,0.01,0.032,0.237,0.164,13.7,7-17,14,0.288,13.0,DNF
+Carlos Sainz Jr.,Williams,15,2.62,2.08,0.2,midfield,0.007,0.022,0.175,0.115,14.3,8-18,15,0.256,13.2,12
+Alexander Albon,Williams,16,2.77,2.19,0.2,midfield,0.005,0.019,0.155,0.113,14.7,9-18,16,0.223,13.8,11
+Fernando Alonso,Aston Martin,17,3.13,1.28,0.8,unreliable,0.005,0.017,0.119,0.462,16.6,8-18,17,0.114,16.9,DNF
+Ryō Hirakawa,Haas,18,3.19,2.45,1.2,midfield,0.004,0.013,0.111,0.161,15.8,10-19,18,0.145,15.2,10
+Lance Stroll,Aston Martin,19,3.34,2.29,0.8,unreliable,0.003,0.01,0.075,0.459,17.7,9-19,19,0.078,17.6,DNF
+Sergio Pérez,Cadillac,20,3.39,2.33,0.0,unreliable,0.003,0.008,0.073,0.359,17.3,10-19,20,0.078,17.3,16
+Valtteri Bottas,Cadillac,21,4.36,3.31,0.0,unreliable,0.002,0.005,0.038,0.368,18.3,12-20,21,0.062,17.7,DNF
+Liam Lawson,Racing Bulls,22,0.67,0.66,4.6,midfield,0.01,0.038,0.31,0.06,12.3,6-17,22,0.079,16.3,7

@@ -1,0 +1,371 @@
+{
+ "by_grid": [
+  {
+   "grid": 1.0,
+   "n": 328,
+   "win": 0.5244,
+   "top10": 0.9116,
+   "mean_finish": 2.0066,
+   "retired": 0.0823
+  },
+  {
+   "grid": 2.0,
+   "n": 326,
+   "win": 0.2546,
+   "top10": 0.8896,
+   "mean_finish": 3.2623,
+   "retired": 0.0644
+  },
+  {
+   "grid": 3.0,
+   "n": 328,
+   "win": 0.1067,
+   "top10": 0.8872,
+   "mean_finish": 4.0728,
+   "retired": 0.0793
+  },
+  {
+   "grid": 4.0,
+   "n": 329,
+   "win": 0.0365,
+   "top10": 0.8602,
+   "mean_finish": 4.6879,
+   "retired": 0.0942
+  },
+  {
+   "grid": 5.0,
+   "n": 329,
+   "win": 0.0182,
+   "top10": 0.7751,
+   "mean_finish": 5.9333,
+   "retired": 0.1337
+  },
+  {
+   "grid": 6.0,
+   "n": 329,
+   "win": 0.0213,
+   "top10": 0.7751,
+   "mean_finish": 6.5207,
+   "retired": 0.1185
+  },
+  {
+   "grid": 7.0,
+   "n": 325,
+   "win": 0.0092,
+   "top10": 0.7108,
+   "mean_finish": 7.7842,
+   "retired": 0.1015
+  },
+  {
+   "grid": 8.0,
+   "n": 328,
+   "win": 0.0061,
+   "top10": 0.625,
+   "mean_finish": 8.4579,
+   "retired": 0.1677
+  },
+  {
+   "grid": 9.0,
+   "n": 329,
+   "win": 0.003,
+   "top10": 0.5957,
+   "mean_finish": 8.631,
+   "retired": 0.1763
+  },
+  {
+   "grid": 10.0,
+   "n": 325,
+   "win": 0.0123,
+   "top10": 0.5723,
+   "mean_finish": 9.4513,
+   "retired": 0.1477
+  },
+  {
+   "grid": 11.0,
+   "n": 323,
+   "win": 0.0031,
+   "top10": 0.4613,
+   "mean_finish": 10.1051,
+   "retired": 0.1455
+  },
+  {
+   "grid": 12.0,
+   "n": 326,
+   "win": 0.0,
+   "top10": 0.362,
+   "mean_finish": 10.6553,
+   "retired": 0.1902
+  },
+  {
+   "grid": 13.0,
+   "n": 325,
+   "win": 0.0,
+   "top10": 0.3477,
+   "mean_finish": 11.3574,
+   "retired": 0.1908
+  },
+  {
+   "grid": 14.0,
+   "n": 325,
+   "win": 0.0062,
+   "top10": 0.2585,
+   "mean_finish": 12.3603,
+   "retired": 0.1631
+  },
+  {
+   "grid": 15.0,
+   "n": 325,
+   "win": 0.0,
+   "top10": 0.2431,
+   "mean_finish": 12.31,
+   "retired": 0.1662
+  },
+  {
+   "grid": 16.0,
+   "n": 326,
+   "win": 0.0,
+   "top10": 0.181,
+   "mean_finish": 13.0428,
+   "retired": 0.2117
+  },
+  {
+   "grid": 17.0,
+   "n": 324,
+   "win": 0.0031,
+   "top10": 0.1512,
+   "mean_finish": 13.3321,
+   "retired": 0.1821
+  },
+  {
+   "grid": 18.0,
+   "n": 319,
+   "win": 0.0,
+   "top10": 0.1285,
+   "mean_finish": 14.1423,
+   "retired": 0.185
+  },
+  {
+   "grid": 19.0,
+   "n": 308,
+   "win": 0.0,
+   "top10": 0.1104,
+   "mean_finish": 14.4688,
+   "retired": 0.1688
+  },
+  {
+   "grid": 20.0,
+   "n": 347,
+   "win": 0.0,
+   "top10": 0.1297,
+   "mean_finish": 14.3931,
+   "retired": 0.1643
+  }
+ ],
+ "lr": {
+  "slope": 0.6485401160704745,
+  "intercept": 2.500338175257819,
+  "r2": 0.5687618660613282,
+  "n": 5829
+ },
+ "n_starts": 7296,
+ "n_races": 349,
+ "n_drivers": 86,
+ "retired_share": 0.15186403508771928,
+ "corr": {
+  "grid": {
+   "grid": 1.0,
+   "quali_gap": 0.818,
+   "practice_gap": 0.691,
+   "team_points": -0.667,
+   "team_top10": -0.691,
+   "team_podium": -0.574,
+   "team_avg_finish": 0.717,
+   "team_avg_grid": 0.746,
+   "team_quali_gap": 0.69,
+   "team_mech_dnf": 0.307,
+   "drv_avg_finish": 0.686,
+   "drv_top10": -0.659,
+   "y_pos": 0.604
+  },
+  "quali_gap": {
+   "grid": 0.818,
+   "quali_gap": 1.0,
+   "practice_gap": 0.8,
+   "team_points": -0.619,
+   "team_top10": -0.654,
+   "team_podium": -0.534,
+   "team_avg_finish": 0.688,
+   "team_avg_grid": 0.728,
+   "team_quali_gap": 0.779,
+   "team_mech_dnf": 0.35,
+   "drv_avg_finish": 0.648,
+   "drv_top10": -0.614,
+   "y_pos": 0.55
+  },
+  "practice_gap": {
+   "grid": 0.691,
+   "quali_gap": 0.8,
+   "practice_gap": 1.0,
+   "team_points": -0.604,
+   "team_top10": -0.655,
+   "team_podium": -0.519,
+   "team_avg_finish": 0.7,
+   "team_avg_grid": 0.75,
+   "team_quali_gap": 0.814,
+   "team_mech_dnf": 0.372,
+   "drv_avg_finish": 0.651,
+   "drv_top10": -0.608,
+   "y_pos": 0.528
+  },
+  "team_points": {
+   "grid": -0.667,
+   "quali_gap": -0.619,
+   "practice_gap": -0.604,
+   "team_points": 1.0,
+   "team_top10": 0.845,
+   "team_podium": 0.946,
+   "team_avg_finish": -0.913,
+   "team_avg_grid": -0.858,
+   "team_quali_gap": -0.736,
+   "team_mech_dnf": -0.318,
+   "drv_avg_finish": -0.828,
+   "drv_top10": 0.757,
+   "y_pos": -0.554
+  },
+  "team_top10": {
+   "grid": -0.691,
+   "quali_gap": -0.654,
+   "practice_gap": -0.655,
+   "team_points": 0.845,
+   "team_top10": 1.0,
+   "team_podium": 0.682,
+   "team_avg_finish": -0.952,
+   "team_avg_grid": -0.886,
+   "team_quali_gap": -0.788,
+   "team_mech_dnf": -0.379,
+   "drv_avg_finish": -0.858,
+   "drv_top10": 0.889,
+   "y_pos": -0.558
+  },
+  "team_podium": {
+   "grid": -0.574,
+   "quali_gap": -0.534,
+   "practice_gap": -0.519,
+   "team_points": 0.946,
+   "team_top10": 0.682,
+   "team_podium": 1.0,
+   "team_avg_finish": -0.792,
+   "team_avg_grid": -0.746,
+   "team_quali_gap": -0.633,
+   "team_mech_dnf": -0.263,
+   "drv_avg_finish": -0.719,
+   "drv_top10": 0.612,
+   "y_pos": -0.482
+  },
+  "team_avg_finish": {
+   "grid": 0.717,
+   "quali_gap": 0.688,
+   "practice_gap": 0.7,
+   "team_points": -0.913,
+   "team_top10": -0.952,
+   "team_podium": -0.792,
+   "team_avg_finish": 1.0,
+   "team_avg_grid": 0.916,
+   "team_quali_gap": 0.826,
+   "team_mech_dnf": 0.449,
+   "drv_avg_finish": 0.902,
+   "drv_top10": -0.851,
+   "y_pos": 0.582
+  },
+  "team_avg_grid": {
+   "grid": 0.746,
+   "quali_gap": 0.728,
+   "practice_gap": 0.75,
+   "team_points": -0.858,
+   "team_top10": -0.886,
+   "team_podium": -0.746,
+   "team_avg_finish": 0.916,
+   "team_avg_grid": 1.0,
+   "team_quali_gap": 0.893,
+   "team_mech_dnf": 0.377,
+   "drv_avg_finish": 0.826,
+   "drv_top10": -0.792,
+   "y_pos": 0.594
+  },
+  "team_quali_gap": {
+   "grid": 0.69,
+   "quali_gap": 0.779,
+   "practice_gap": 0.814,
+   "team_points": -0.736,
+   "team_top10": -0.788,
+   "team_podium": -0.633,
+   "team_avg_finish": 0.826,
+   "team_avg_grid": 0.893,
+   "team_quali_gap": 1.0,
+   "team_mech_dnf": 0.421,
+   "drv_avg_finish": 0.745,
+   "drv_top10": -0.704,
+   "y_pos": 0.55
+  },
+  "team_mech_dnf": {
+   "grid": 0.307,
+   "quali_gap": 0.35,
+   "practice_gap": 0.372,
+   "team_points": -0.318,
+   "team_top10": -0.379,
+   "team_podium": -0.263,
+   "team_avg_finish": 0.449,
+   "team_avg_grid": 0.377,
+   "team_quali_gap": 0.421,
+   "team_mech_dnf": 1.0,
+   "drv_avg_finish": 0.413,
+   "drv_top10": -0.35,
+   "y_pos": 0.254
+  },
+  "drv_avg_finish": {
+   "grid": 0.686,
+   "quali_gap": 0.648,
+   "practice_gap": 0.651,
+   "team_points": -0.828,
+   "team_top10": -0.858,
+   "team_podium": -0.719,
+   "team_avg_finish": 0.902,
+   "team_avg_grid": 0.826,
+   "team_quali_gap": 0.745,
+   "team_mech_dnf": 0.413,
+   "drv_avg_finish": 1.0,
+   "drv_top10": -0.93,
+   "y_pos": 0.562
+  },
+  "drv_top10": {
+   "grid": -0.659,
+   "quali_gap": -0.614,
+   "practice_gap": -0.608,
+   "team_points": 0.757,
+   "team_top10": 0.889,
+   "team_podium": 0.612,
+   "team_avg_finish": -0.851,
+   "team_avg_grid": -0.792,
+   "team_quali_gap": -0.704,
+   "team_mech_dnf": -0.35,
+   "drv_avg_finish": -0.93,
+   "drv_top10": 1.0,
+   "y_pos": -0.531
+  },
+  "y_pos": {
+   "grid": 0.604,
+   "quali_gap": 0.55,
+   "practice_gap": 0.528,
+   "team_points": -0.554,
+   "team_top10": -0.558,
+   "team_podium": -0.482,
+   "team_avg_finish": 0.582,
+   "team_avg_grid": 0.594,
+   "team_quali_gap": 0.55,
+   "team_mech_dnf": 0.254,
+   "drv_avg_finish": 0.562,
+   "drv_top10": -0.531,
+   "y_pos": 1.0
+  }
+ }
+}

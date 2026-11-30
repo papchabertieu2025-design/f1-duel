@@ -1,0 +1,220 @@
+{
+ "params": {
+  "min_samples_leaf": 20,
+  "max_features": 0.33
+ },
+ "cv": [
+  {
+   "min_samples_leaf": 5,
+   "max_features": 0.33,
+   "cv_pair_accuracy": 0.7699849494732316
+  },
+  {
+   "min_samples_leaf": 5,
+   "max_features": 0.66,
+   "cv_pair_accuracy": 0.7667168350892282
+  },
+  {
+   "min_samples_leaf": 20,
+   "max_features": 0.33,
+   "cv_pair_accuracy": 0.7744141044936573
+  },
+  {
+   "min_samples_leaf": 20,
+   "max_features": 0.66,
+   "cv_pair_accuracy": 0.7721780262309181
+  },
+  {
+   "min_samples_leaf": 50,
+   "max_features": 0.33,
+   "cv_pair_accuracy": 0.7736400774027091
+  },
+  {
+   "min_samples_leaf": 50,
+   "max_features": 0.66,
+   "cv_pair_accuracy": 0.7737690819178671
+  }
+ ],
+ "past_2020_2025": {
+  "races": 131,
+  "pair_accuracy": 0.7727272727272727
+ },
+ "season_2026": {
+  "races": 20,
+  "RF": 0.8121546961325967,
+  "A": 0.8082480202578269,
+  "B": 0.7817627762430939,
+  "RF_beats_B": 12,
+  "RF_beats_A": 11
+ },
+ "permutation_importance_pts": {
+  "grid": 5.234285424188816,
+  "quali_gap": 1.088798764800303,
+  "team_points": 0.5951746388467161,
+  "team_avg_grid": 0.49709024517411216,
+  "practice_gap": 0.24541005852608988,
+  "drv_avg_finish": 0.21532710234225538,
+  "team_avg_finish": 0.09335008813310397,
+  "team_top10": 0.0212065248262594,
+  "drv_top10": 0.011578406442055433,
+  "team_podium": 0.011166799065642774,
+  "team_mech_dnf": -0.026137383377480655,
+  "team_quali_gap": -0.028006187766662267
+ },
+ "impurity_importance": {
+  "grid": 0.2287,
+  "team_points": 0.1636,
+  "team_avg_grid": 0.1489,
+  "team_avg_finish": 0.1052,
+  "quali_gap": 0.103,
+  "team_top10": 0.0558,
+  "team_quali_gap": 0.0497,
+  "drv_avg_finish": 0.0456,
+  "practice_gap": 0.0428,
+  "team_podium": 0.0399,
+  "drv_top10": 0.0096,
+  "team_mech_dnf": 0.0072
+ },
+ "per_race_2026": [
+  {
+   "round": 1,
+   "grand_prix": "Australia",
+   "duels_A": 0.837,
+   "duels_B": 0.788,
+   "duels_RF": 0.8478
+  },
+  {
+   "round": 2,
+   "grand_prix": "China",
+   "duels_A": 0.8133,
+   "duels_B": 0.8267,
+   "duels_RF": 0.8
+  },
+  {
+   "round": 3,
+   "grand_prix": "Japan",
+   "duels_A": 0.8913,
+   "duels_B": 0.8957,
+   "duels_RF": 0.8913
+  },
+  {
+   "round": 4,
+   "grand_prix": "Miami",
+   "duels_A": 0.7822,
+   "duels_B": 0.7733,
+   "duels_RF": 0.7511
+  },
+  {
+   "round": 5,
+   "grand_prix": "Canada",
+   "duels_A": 0.71,
+   "duels_B": 0.725,
+   "duels_RF": 0.73
+  },
+  {
+   "round": 6,
+   "grand_prix": "Monaco",
+   "duels_A": 0.6574,
+   "duels_B": 0.662,
+   "duels_RF": 0.6528
+  },
+  {
+   "round": 7,
+   "grand_prix": "Barcelona-Catalunya",
+   "duels_A": 0.8145,
+   "duels_B": 0.819,
+   "duels_RF": 0.8371
+  },
+  {
+   "round": 8,
+   "grand_prix": "Austria",
+   "duels_A": 0.9067,
+   "duels_B": 0.9111,
+   "duels_RF": 0.8933
+  },
+  {
+   "round": 9,
+   "grand_prix": "Great Britain",
+   "duels_A": 0.7565,
+   "duels_B": 0.7304,
+   "duels_RF": 0.7696
+  },
+  {
+   "round": 10,
+   "grand_prix": "Belgium",
+   "duels_A": 0.8553,
+   "duels_B": 0.7939,
+   "duels_RF": 0.8684
+  },
+  {
+   "round": 11,
+   "grand_prix": "Hungary",
+   "duels_A": 0.8246,
+   "duels_B": 0.8333,
+   "duels_RF": 0.807
+  },
+  {
+   "round": 12,
+   "grand_prix": "Netherlands",
+   "duels_A": 0.819,
+   "duels_B": 0.819,
+   "duels_RF": 0.81
+  },
+  {
+   "round": 13,
+   "grand_prix": "Italy",
+   "duels_A": 0.8377,
+   "duels_B": 0.7237,
+   "duels_RF": 0.8202
+  },
+  {
+   "round": 14,
+   "grand_prix": "Spain",
+   "duels_A": 0.8533,
+   "duels_B": 0.88,
+   "duels_RF": 0.8622
+  },
+  {
+   "round": 15,
+   "grand_prix": "Azerbaijan",
+   "duels_A": 0.7454,
+   "duels_B": 0.6667,
+   "duels_RF": 0.7222
+  },
+  {
+   "round": 16,
+   "grand_prix": "Bahrain",
+   "duels_A": 0.7435,
+   "duels_B": 0.7478,
+   "duels_RF": 0.7783
+  },
+  {
+   "round": 17,
+   "grand_prix": "Singapore",
+   "duels_A": 0.8728,
+   "duels_B": 0.807,
+   "duels_RF": 0.8772
+  },
+  {
+   "round": 18,
+   "grand_prix": "United States",
+   "duels_A": 0.8509,
+   "duels_B": 0.8684,
+   "duels_RF": 0.8991
+  },
+  {
+   "round": 19,
+   "grand_prix": "Mexico",
+   "duels_A": 0.7557,
+   "duels_B": 0.7059,
+   "duels_RF": 0.7873
+  },
+  {
+   "round": 20,
+   "grand_prix": "S\u00e3o Paulo",
+   "duels_A": 0.8238,
+   "duels_B": 0.6476,
+   "duels_RF": 0.819
+  }
+ ]
+}

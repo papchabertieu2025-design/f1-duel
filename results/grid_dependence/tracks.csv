@@ -1,0 +1,33 @@
+circuitId,track,races,years,rho,places_changed,gain,ci_low,ci_high,A_better,B_better,class,on_2026_calendar
+monaco,Monaco,14,2011-2025,0.845,2.7,-3.32,-5.04,-1.52,2,12,grid-dependent,True
+yeongam,Yeongam,3,2011-2013,0.87,2.88,-1.69,-4.35,2.22,1,2,neutral,False
+nurburgring,Nurburgring,3,2011-2020,0.856,3.05,-0.09,-1.75,1.11,2,1,neutral,False
+shanghai,Shanghai (China),11,2011-2025,0.811,2.82,0.18,-2.58,2.83,5,6,neutral,True
+silverstone,Silverstone (Britain),16,2011-2025,0.744,3.2,0.57,-1.67,2.91,9,7,neutral,True
+melbourne,Melbourne (Australia),13,2011-2025,0.777,3.25,0.67,-1.16,2.48,7,5,neutral,True
+marina-bay,Marina Bay (Singapore),13,2011-2025,0.79,3.26,0.73,-1.78,3.27,7,6,neutral,True
+mexico-city,Mexico City,10,2015-2025,0.827,2.69,0.81,-1.01,2.45,7,3,neutral,True
+baku,Baku (Azerbaijan),9,2016-2025,0.698,3.54,0.91,-2.51,3.97,5,4,neutral,True
+spielberg,Spielberg (Austria),14,2014-2025,0.765,3.0,1.04,-1.33,3.39,8,6,neutral,True
+montreal,Montréal (Canada),13,2011-2025,0.748,3.2,1.1,-1.97,4.4,6,7,neutral,True
+lusail,Lusail (Qatar),4,2021-2025,0.716,3.29,1.11,-2.54,3.65,3,1,neutral,True
+imola,Imola,5,2020-2025,0.727,3.36,1.31,-3.27,4.92,3,2,neutral,False
+interlagos,Interlagos (São Paulo),14,2011-2025,0.705,3.32,1.42,-0.83,3.57,10,4,neutral,True
+yas-marina,Yas Marina (Abu Dhabi),15,2011-2025,0.755,2.76,1.52,-0.98,4.24,8,6,neutral,True
+buddh,Buddh,3,2011-2013,0.797,2.96,1.98,0.44,4.0,3,0,model-friendly,False
+paul-ricard,Paul Ricard,4,2018-2022,0.808,2.54,2.03,-3.09,7.06,3,1,neutral,False
+suzuka,Suzuka (Japan),13,2011-2025,0.822,2.63,2.08,0.14,3.84,10,3,model-friendly,True
+sepang,Sepang (Bahrain GP 2026),7,2011-2017,0.73,3.72,2.12,-0.79,5.29,4,3,neutral,True
+bahrain,Bahrain,15,2012-2025,0.709,3.36,2.18,0.21,4.19,10,5,model-friendly,False
+hockenheimring,Hockenheimring,5,2012-2019,0.545,3.94,2.47,0.81,4.47,5,0,model-friendly,False
+jeddah,Jeddah,5,2021-2025,0.822,2.48,2.57,0.88,4.66,4,0,model-friendly,False
+catalunya,Barcelona,15,2011-2025,0.837,2.61,2.68,0.63,4.98,9,5,model-friendly,True
+miami,Miami,4,2022-2025,0.801,2.82,2.8,-0.53,6.12,2,1,neutral,True
+monza,Monza (Italy),15,2011-2025,0.755,3.0,2.91,-0.22,6.43,9,6,neutral,True
+hungaroring,Hungaroring (Hungary),15,2011-2025,0.757,3.23,2.95,0.63,5.38,12,3,model-friendly,True
+spa-francorchamps,Spa (Belgium),15,2011-2025,0.735,3.33,2.98,-2.22,6.91,13,2,neutral,True
+austin,Austin (USA),13,2012-2025,0.749,3.14,3.39,1.66,5.28,10,3,model-friendly,True
+zandvoort,Zandvoort (Netherlands),5,2021-2025,0.652,3.29,4.24,0.64,8.04,4,0,model-friendly,True
+sirius,Sirius,8,2014-2021,0.669,3.43,4.66,1.47,7.81,6,2,model-friendly,False
+istanbul,Istanbul,3,2011-2021,0.625,3.88,4.99,2.77,6.32,3,0,model-friendly,False
+las-vegas,Las Vegas,3,2023-2025,0.494,4.24,7.17,3.7,9.47,3,0,model-friendly,True

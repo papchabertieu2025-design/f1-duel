@@ -1,0 +1,86 @@
+{
+ "races": 310,
+ "tracks": 32,
+ "classes": {
+  "neutral": 19,
+  "model-friendly": 12,
+  "grid-dependent": 1
+ },
+ "grid_dependent": [
+  "Monaco"
+ ],
+ "model_friendly": [
+  "Buddh",
+  "Suzuka (Japan)",
+  "Bahrain",
+  "Hockenheimring",
+  "Jeddah",
+  "Barcelona",
+  "Hungaroring (Hungary)",
+  "Austin (USA)",
+  "Zandvoort (Netherlands)",
+  "Sirius",
+  "Istanbul",
+  "Las Vegas"
+ ],
+ "regression_races": {
+  "slope": -11.180084855097936,
+  "slope_se": 1.6507369379987515,
+  "intercept": 10.121283469194196,
+  "p": 6.408829670745236e-11,
+  "r2": 0.12962535926647092
+ },
+ "regression_tracks": {
+  "slope": -15.554804344559615,
+  "slope_se": 3.042758829556666,
+  "p": 1.6976081056984673e-05,
+  "r2": 0.4655577563768006,
+  "spearman": -0.5213565623807583,
+  "spearman_p": 0.0022142916916701085
+ },
+ "rho_overall_mean": 0.757404594852418,
+ "most_grid_bound": [
+  {
+   "track": "Yeongam",
+   "rho": 0.87
+  },
+  {
+   "track": "Nurburgring",
+   "rho": 0.856
+  },
+  {
+   "track": "Monaco",
+   "rho": 0.845
+  },
+  {
+   "track": "Barcelona",
+   "rho": 0.837
+  },
+  {
+   "track": "Mexico City",
+   "rho": 0.827
+  }
+ ],
+ "least_grid_bound": [
+  {
+   "track": "Las Vegas",
+   "rho": 0.494
+  },
+  {
+   "track": "Hockenheimring",
+   "rho": 0.545
+  },
+  {
+   "track": "Istanbul",
+   "rho": 0.625
+  },
+  {
+   "track": "Zandvoort (Netherlands)",
+   "rho": 0.652
+  },
+  {
+   "track": "Sirius",
+   "rho": 0.669
+  }
+ ]
+}

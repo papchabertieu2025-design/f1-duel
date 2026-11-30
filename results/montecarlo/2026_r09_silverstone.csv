@@ -1,0 +1,23 @@
+driver,team,grid,quali_gap_pct,practice_gap_pct,team_points_last5,car_family,A_p_win,A_p_podium,A_p_top10,A_p_dnf,A_exp_pos,A_range80,B_pos,Bsim_p_top10,Bsim_exp_pos,real_finish
+Kimi Antonelli,Mercedes,1,0.0,0.24,29.0,top,0.244,0.589,0.889,0.11,4.7,1-6,1,0.869,5.5,15
+Charles Leclerc,Ferrari,2,0.2,0.67,19.8,top,0.132,0.403,0.924,0.062,5.2,1-8,2,0.914,5.1,1
+Lewis Hamilton,Ferrari,3,0.39,0.0,19.8,top,0.14,0.433,0.926,0.067,5.0,1-7,3,0.903,5.5,3
+George Russell,Mercedes,4,0.42,0.76,29.0,top,0.149,0.427,0.88,0.114,5.6,1-7,4,0.825,6.9,2
+Isack Hadjar,Red Bull,5,0.72,1.21,19.2,top,0.065,0.212,0.741,0.209,8.4,2-10,5,0.701,8.6,5
+Lando Norris,McLaren,6,0.87,1.15,17.6,top,0.058,0.186,0.762,0.167,8.2,2-10,6,0.723,8.3,4
+Max Verstappen,Red Bull,7,0.89,1.1,19.2,top,0.054,0.183,0.719,0.214,8.8,2-10,7,0.622,9.7,20
+Oscar Piastri,McLaren,8,1.05,0.99,17.6,top,0.053,0.174,0.744,0.167,8.5,2-11,8,0.631,9.4,11
+Arvid Lindblad,Racing Bulls,9,1.36,2.33,6.6,midfield,0.019,0.07,0.522,0.116,10.5,4-14,9,0.613,9.4,7
+Liam Lawson,Racing Bulls,10,1.35,1.78,6.6,midfield,0.021,0.078,0.561,0.113,10.2,4-14,10,0.551,10.1,6
+Gabriel Bortoleto,Audi,11,1.53,1.99,0.0,midfield,0.013,0.044,0.393,0.165,12.0,5-15,11,0.454,11.2,8
+Nico Hülkenberg,Audi,12,1.62,1.66,0.0,midfield,0.012,0.044,0.398,0.159,11.8,5-15,12,0.405,11.7,DNF
+Oliver Bearman,Haas,13,2.71,2.37,0.6,midfield,0.007,0.031,0.271,0.161,13.2,7-16,13,0.349,12.3,12
+Carlos Sainz Jr.,Williams,14,2.78,2.72,1.8,midfield,0.006,0.022,0.227,0.165,13.7,7-17,14,0.307,12.8,17
+Pierre Gasly,Alpine,15,2.22,4.21,6.2,midfield,0.006,0.02,0.195,0.065,13.7,8-17,15,0.294,12.5,10
+Alexander Albon,Williams,16,2.87,2.73,1.8,midfield,0.005,0.019,0.2,0.162,14.0,8-17,16,0.217,13.9,DNF
+Esteban Ocon,Haas,17,2.92,2.72,0.6,midfield,0.004,0.018,0.175,0.165,14.4,8-18,17,0.198,14.2,13
+Valtteri Bottas,Cadillac,18,3.54,3.24,0.0,unreliable,0.002,0.006,0.083,0.439,17.1,9-18,18,0.104,16.8,16
+Franco Colapinto,Alpine,19,3.64,1.91,6.2,midfield,0.007,0.026,0.262,0.062,12.9,7-17,19,0.155,14.5,9
+Sergio Pérez,Cadillac,20,3.79,3.34,0.0,unreliable,0.002,0.007,0.066,0.449,17.5,10-19,20,0.077,17.4,14
+Fernando Alonso,Aston Martin,22,5.0,4.14,0.2,unreliable,0.001,0.004,0.035,0.503,18.7,12-19,22,0.044,18.5,18
+Lance Stroll,Aston Martin,22,5.0,4.34,0.2,unreliable,0.0,0.003,0.029,0.518,18.9,12-20,22,0.045,18.4,19

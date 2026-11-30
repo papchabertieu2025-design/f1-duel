@@ -60,21 +60,21 @@ def _prev_mean(s, groups, window):
     return s.groupby(groups).transform(lambda x: x.shift(1).rolling(window, min_periods=1).mean())
 
 
-def upcoming_entries(year, rnd):
+def upcoming_entries(year, rnd, path=None):
     """Drivers expected at race (year, rnd): the line-up of the latest race run, plus the
     weekend data if a file data/upcoming/{year}_r{rnd:02d}.csv exists (filled in on Saturday night):
     columns driverId, grid, quali_time_s, practice_time_s (any can be left empty)."""
     res = _read("races-race-results")
     last = res[res.year == res.year.max()]
     last = last[last["round"] == last["round"].max()][["driverId", "constructorId", "engineManufacturerId"]]
-    path = ROOT / "data" / "upcoming" / f"{year}_r{rnd:02d}.csv"
+    path = Path(path) if path else ROOT / "data" / "upcoming" / f"{year}_r{rnd:02d}.csv"
     if path.exists():
         extra = pd.read_csv(path)
         last = extra.drop(columns=["constructorId", "engineManufacturerId"], errors="ignore").merge(last, on="driverId", how="left")
     return last
 
 
-def build(upcoming=None):
+def build(upcoming=None, upcoming_file=None):
     """upcoming = (year, round) of a race not run yet -> its rows are added with empty results."""
     races = _read("races")
     races = races[races.year >= FIRST_YEAR].copy()
@@ -91,7 +91,7 @@ def build(upcoming=None):
     if upcoming is not None:
         y, r = upcoming
         race = races[(races.year == y) & (races["round"] == r)].iloc[0]
-        ent = upcoming_entries(y, r)
+        ent = upcoming_entries(y, r, upcoming_file)
         add = pd.DataFrame({"raceId": race["id"], "year": y, "round": r, "driverId": ent.driverId,
                             "constructorId": ent.constructorId, "engineManufacturerId": ent.engineManufacturerId,
                             "gridPositionText": "?"})

@@ -1,0 +1,23 @@
+driver,team,grid,quali_gap_pct,practice_gap_pct,team_points_last5,car_family,A_p_win,A_p_podium,A_p_top10,A_p_dnf,A_exp_pos,A_range80,B_pos,Bsim_p_top10,Bsim_exp_pos,real_finish
+Max Verstappen,Red Bull,1,0.0,0.29,21.2,top,0.147,0.434,0.879,0.114,5.6,1-7,1,0.879,5.4,1
+Lewis Hamilton,Ferrari,2,0.31,0.77,16.8,top,0.09,0.292,0.857,0.114,6.6,1-9,2,0.866,5.8,3
+Kimi Antonelli,Mercedes,3,0.53,0.0,33.4,top,0.24,0.598,0.935,0.064,4.1,1-6,3,0.904,5.6,2
+Charles Leclerc,Ferrari,4,0.56,0.74,16.8,top,0.078,0.254,0.845,0.107,6.9,2-10,4,0.824,6.9,4
+Lando Norris,McLaren,5,0.66,0.89,19.8,top,0.075,0.23,0.786,0.166,7.8,2-10,5,0.762,7.8,9
+Oscar Piastri,McLaren,6,0.66,1.1,19.8,top,0.063,0.205,0.774,0.165,8.1,2-10,6,0.724,8.4,6
+George Russell,Mercedes,7,0.78,0.63,33.4,top,0.136,0.404,0.925,0.062,5.2,1-8,7,0.762,7.7,20
+Isack Hadjar,Red Bull,8,0.45,0.58,21.2,top,0.073,0.234,0.841,0.114,7.1,2-9,8,0.681,8.8,5
+Pierre Gasly,Alpine,9,1.35,2.01,3.0,midfield,0.018,0.062,0.512,0.065,10.5,5-14,9,0.655,8.8,16
+Gabriel Bortoleto,Audi,10,1.77,1.98,1.4,midfield,0.013,0.049,0.393,0.171,12.0,5-15,10,0.522,10.5,18
+Liam Lawson,Racing Bulls,11,1.99,2.04,3.6,midfield,0.013,0.047,0.427,0.066,11.2,5-15,11,0.536,10.0,7
+Fernando Alonso,Aston Martin,12,2.2,1.99,0.4,unreliable,0.006,0.019,0.161,0.565,16.2,6-16,12,0.204,15.7,8
+Carlos Sainz Jr.,Williams,13,2.52,2.51,0.2,midfield,0.007,0.026,0.248,0.163,13.5,7-17,13,0.36,12.2,17
+Lance Stroll,Aston Martin,14,2.56,2.61,0.4,unreliable,0.004,0.014,0.116,0.561,17.0,7-17,14,0.154,16.4,12
+Nico Hülkenberg,Audi,15,2.99,2.13,1.4,midfield,0.007,0.023,0.24,0.163,13.6,7-17,15,0.269,13.2,11
+Oliver Bearman,Haas,16,3.0,2.48,1.2,unreliable,0.006,0.021,0.19,0.211,14.5,8-17,16,0.217,14.0,14
+Esteban Ocon,Haas,17,3.26,2.02,1.2,unreliable,0.006,0.021,0.19,0.219,14.4,8-17,17,0.184,14.5,15
+Alexander Albon,Williams,18,3.65,2.85,0.2,midfield,0.003,0.013,0.132,0.159,15.2,9-18,18,0.166,14.7,DNF
+Valtteri Bottas,Cadillac,19,3.66,3.77,0.0,unreliable,0.002,0.006,0.053,0.514,18.3,10-19,19,0.078,17.7,DNF
+Sergio Pérez,Cadillac,20,4.0,4.07,0.0,unreliable,0.001,0.004,0.039,0.508,18.6,11-19,20,0.062,18.0,19
+Franco Colapinto,Alpine,21,2.15,1.68,3.0,midfield,0.008,0.025,0.255,0.066,13.0,7-17,21,0.103,15.3,13
+Arvid Lindblad,Racing Bulls,22,2.89,1.85,3.6,midfield,0.005,0.02,0.203,0.067,13.7,8-18,22,0.088,15.6,10

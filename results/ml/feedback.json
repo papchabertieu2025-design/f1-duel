@@ -1,0 +1,413 @@
+{
+ "by_season": {
+  "2020": {
+   "races": 17,
+   "A": 0.7509664948453608,
+   "grid": 0.7442010309278351,
+   "scorers_A": 7.529411764705882,
+   "scorers_grid": 7.470588235294118
+  },
+  "2021": {
+   "races": 22,
+   "A": 0.7899284127375956,
+   "grid": 0.7721550234509997,
+   "scorers_A": 7.863636363636363,
+   "scorers_grid": 7.863636363636363
+  },
+  "2022": {
+   "races": 22,
+   "A": 0.7393551562884568,
+   "grid": 0.711050947575683,
+   "scorers_A": 7.545454545454546,
+   "scorers_grid": 7.2727272727272725
+  },
+  "2023": {
+   "races": 22,
+   "A": 0.7606120434353406,
+   "grid": 0.736426456071076,
+   "scorers_A": 7.909090909090909,
+   "scorers_grid": 7.363636363636363
+  },
+  "2024": {
+   "races": 24,
+   "A": 0.802027027027027,
+   "grid": 0.8002252252252252,
+   "scorers_A": 8.333333333333334,
+   "scorers_grid": 8.375
+  },
+  "2025": {
+   "races": 24,
+   "A": 0.7567811934900542,
+   "grid": 0.7579113924050633,
+   "scorers_A": 7.75,
+   "scorers_grid": 7.791666666666667
+  },
+  "2026": {
+   "races": 20,
+   "A": 0.8082412523020258,
+   "grid": 0.7817679558011049,
+   "scorers_A": 8.0,
+   "scorers_grid": 7.6
+  }
+ },
+ "modelA_permutation_pts": {
+  "grid": 4.148249088274664,
+  "quali_gap": 1.5303571879019913,
+  "practice_gap": 2.5912980644542802,
+  "team_points": 5.796647384515999,
+  "car_family": 0.028285669165435585
+ },
+ "modelA_score_order_pair_acc_2020_2025": 0.7705726361150245,
+ "rf_builtin_importance": {
+  "grid": 0.20370770157776621,
+  "quali_gap": 0.09964059143040772,
+  "practice_gap": 0.04390210847510123,
+  "team_points": 0.1654033427380945,
+  "team_top10": 0.060367600060915204,
+  "team_podium": 0.04088561065738172,
+  "team_avg_finish": 0.12762971245639426,
+  "team_avg_grid": 0.16593020851635798,
+  "team_quali_gap": 0.05257437370837536,
+  "team_mech_dnf": 0.0032724149169741667,
+  "drv_avg_finish": 0.02829128180054212,
+  "drv_top10": 0.008395053661689522
+ },
+ "knn_by_k": {
+  "20": {
+   "2020-2025": 0.7539570730090329,
+   "2026": 0.7960405156537753
+  },
+  "50": {
+   "2020-2025": 0.7638186790420154,
+   "2026": 0.804097605893186
+  },
+  "100": {
+   "2020-2025": 0.7677550343913152,
+   "2026": 0.8043278084714549
+  },
+  "200": {
+   "2020-2025": 0.768003646308113,
+   "2026": 0.8066298342541437
+  },
+  "400": {
+   "2020-2025": 0.76601475097373,
+   "2026": 0.8036372007366482
+  }
+ },
+ "train_sizes": {
+  "cv": [
+   3860,
+   3893,
+   3807,
+   3868,
+   3844,
+   3844
+  ],
+  "test1": [
+   4264,
+   4602,
+   5038,
+   5476,
+   5912,
+   6388
+  ],
+  "test2": [
+   6864,
+   7275
+  ]
+ },
+ "neighbours": {
+  "race": "2026 round 20",
+  "n_past": 7275,
+  "k": 200,
+  "drivers": [
+   {
+    "driverId": "lando-norris",
+    "grid": 1.0,
+    "team_points": 11.6,
+    "nb_grid_min": 1.0,
+    "nb_grid_p05": 1.0,
+    "nb_grid_median": 4.0,
+    "nb_grid_p95": 7.0,
+    "nb_grid_max": 9.0,
+    "nb_grid_sd": 1.8460159804292051,
+    "nb_team_points_mean": 13.435500000000001,
+    "prediction": 6.74
+   },
+   {
+    "driverId": "kimi-antonelli",
+    "grid": 2.0,
+    "team_points": 24.4,
+    "nb_grid_min": 1.0,
+    "nb_grid_p05": 1.0,
+    "nb_grid_median": 3.0,
+    "nb_grid_p95": 6.0,
+    "nb_grid_max": 9.0,
+    "nb_grid_sd": 1.6366963676870552,
+    "nb_team_points_mean": 25.573,
+    "prediction": 5.01
+   },
+   {
+    "driverId": "liam-lawson",
+    "grid": 3.0,
+    "team_points": 5.4,
+    "nb_grid_min": 1.0,
+    "nb_grid_p05": 3.0,
+    "nb_grid_median": 7.0,
+    "nb_grid_p95": 10.0,
+    "nb_grid_max": 11.0,
+    "nb_grid_sd": 2.1500639525372263,
+    "nb_team_points_mean": 6.605499999999999,
+    "prediction": 9.205
+   },
+   {
+    "driverId": "nico-hulkenberg",
+    "grid": 4.0,
+    "team_points": 1.6,
+    "nb_grid_min": 2.0,
+    "nb_grid_p05": 5.0,
+    "nb_grid_median": 9.0,
+    "nb_grid_p95": 12.0,
+    "nb_grid_max": 13.0,
+    "nb_grid_sd": 2.18577217477028,
+    "nb_team_points_mean": 2.05,
+    "prediction": 11.62
+   },
+   {
+    "driverId": "isack-hadjar",
+    "grid": 5.0,
+    "team_points": 28.8,
+    "nb_grid_min": 1.0,
+    "nb_grid_p05": 1.950000000000001,
+    "nb_grid_median": 4.0,
+    "nb_grid_p95": 8.0,
+    "nb_grid_max": 9.0,
+    "nb_grid_sd": 1.9057544437833538,
+    "nb_team_points_mean": 28.148999999999997,
+    "prediction": 5.795
+   },
+   {
+    "driverId": "oliver-bearman",
+    "grid": 6.0,
+    "team_points": 1.4,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 6.0,
+    "nb_grid_median": 9.0,
+    "nb_grid_p95": 13.0,
+    "nb_grid_max": 14.0,
+    "nb_grid_sd": 2.1563858652847827,
+    "nb_team_points_mean": 2.1010000000000004,
+    "prediction": 12.09
+   },
+   {
+    "driverId": "george-russell",
+    "grid": 7.0,
+    "team_points": 24.4,
+    "nb_grid_min": 1.0,
+    "nb_grid_p05": 1.0,
+    "nb_grid_median": 4.0,
+    "nb_grid_p95": 9.0,
+    "nb_grid_max": 11.0,
+    "nb_grid_sd": 2.3726778120933316,
+    "nb_team_points_mean": 24.858999999999995,
+    "prediction": 5.33
+   },
+   {
+    "driverId": "fernando-alonso",
+    "grid": 8.0,
+    "team_points": 0.8,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 8.0,
+    "nb_grid_median": 14.0,
+    "nb_grid_p95": 21.049999999999983,
+    "nb_grid_max": 22.0,
+    "nb_grid_sd": 4.285918804643877,
+    "nb_team_points_mean": 1.2269999999999999,
+    "prediction": 15.015
+   },
+   {
+    "driverId": "alexander-albon",
+    "grid": 9.0,
+    "team_points": 0.2,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 7.0,
+    "nb_grid_median": 13.0,
+    "nb_grid_p95": 17.0,
+    "nb_grid_max": 18.0,
+    "nb_grid_sd": 2.820975008751407,
+    "nb_team_points_mean": 0.5898333333333333,
+    "prediction": 14.575
+   },
+   {
+    "driverId": "oscar-piastri",
+    "grid": 10.0,
+    "team_points": 11.6,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 6.950000000000001,
+    "nb_grid_median": 11.0,
+    "nb_grid_p95": 17.0,
+    "nb_grid_max": 20.0,
+    "nb_grid_sd": 3.2251976683608095,
+    "nb_team_points_mean": 10.263,
+    "prediction": 11.22
+   },
+   {
+    "driverId": "rafael-camara",
+    "grid": 11.0,
+    "team_points": 1.4,
+    "nb_grid_min": 7.0,
+    "nb_grid_p05": 10.0,
+    "nb_grid_median": 15.0,
+    "nb_grid_p95": 19.0,
+    "nb_grid_max": 20.0,
+    "nb_grid_sd": 2.6113167176732888,
+    "nb_team_points_mean": 2.568,
+    "prediction": 13.915
+   },
+   {
+    "driverId": "carlos-sainz-jr",
+    "grid": 12.0,
+    "team_points": 0.2,
+    "nb_grid_min": 9.0,
+    "nb_grid_p05": 12.0,
+    "nb_grid_median": 16.0,
+    "nb_grid_p95": 19.0,
+    "nb_grid_max": 20.0,
+    "nb_grid_sd": 2.2076231562474606,
+    "nb_team_points_mean": 0.8270000000000001,
+    "prediction": 15.215
+   },
+   {
+    "driverId": "franco-colapinto",
+    "grid": 13.0,
+    "team_points": 0.2,
+    "nb_grid_min": 6.0,
+    "nb_grid_p05": 11.0,
+    "nb_grid_median": 16.0,
+    "nb_grid_p95": 20.0,
+    "nb_grid_max": 22.0,
+    "nb_grid_sd": 2.8383049519035124,
+    "nb_team_points_mean": 1.0086666666666668,
+    "prediction": 14.935
+   },
+   {
+    "driverId": "charles-leclerc",
+    "grid": 14.0,
+    "team_points": 26.6,
+    "nb_grid_min": 3.0,
+    "nb_grid_p05": 4.0,
+    "nb_grid_median": 8.0,
+    "nb_grid_p95": 18.049999999999983,
+    "nb_grid_max": 20.0,
+    "nb_grid_sd": 4.199330303750825,
+    "nb_team_points_mean": 25.273500000000002,
+    "prediction": 8.02
+   },
+   {
+    "driverId": "pierre-gasly",
+    "grid": 15.0,
+    "team_points": 0.2,
+    "nb_grid_min": 9.0,
+    "nb_grid_p05": 11.950000000000001,
+    "nb_grid_median": 17.0,
+    "nb_grid_p95": 20.0,
+    "nb_grid_max": 22.0,
+    "nb_grid_sd": 2.6381385482949904,
+    "nb_team_points_mean": 1.367,
+    "prediction": 14.795
+   },
+   {
+    "driverId": "lance-stroll",
+    "grid": 16.0,
+    "team_points": 0.8,
+    "nb_grid_min": 9.0,
+    "nb_grid_p05": 12.0,
+    "nb_grid_median": 19.0,
+    "nb_grid_p95": 22.0,
+    "nb_grid_max": 24.0,
+    "nb_grid_sd": 3.2755114104518093,
+    "nb_team_points_mean": 0.455,
+    "prediction": 17.23
+   },
+   {
+    "driverId": "arvid-lindblad",
+    "grid": 18.0,
+    "team_points": 5.4,
+    "nb_grid_min": 11.0,
+    "nb_grid_p05": 13.0,
+    "nb_grid_median": 17.0,
+    "nb_grid_p95": 20.0,
+    "nb_grid_max": 24.0,
+    "nb_grid_sd": 2.470824761086872,
+    "nb_team_points_mean": 4.227,
+    "prediction": 14.04
+   },
+   {
+    "driverId": "gabriel-bortoleto",
+    "grid": 19.0,
+    "team_points": 1.6,
+    "nb_grid_min": 10.0,
+    "nb_grid_p05": 13.0,
+    "nb_grid_median": 18.0,
+    "nb_grid_p95": 20.0,
+    "nb_grid_max": 22.0,
+    "nb_grid_sd": 2.258091007909114,
+    "nb_team_points_mean": 1.537,
+    "prediction": 14.83
+   },
+   {
+    "driverId": "lewis-hamilton",
+    "grid": 20.0,
+    "team_points": 26.6,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 7.950000000000001,
+    "nb_grid_median": 14.0,
+    "nb_grid_p95": 22.0,
+    "nb_grid_max": 24.0,
+    "nb_grid_sd": 4.600043478055397,
+    "nb_team_points_mean": 23.853,
+    "prediction": 9.275
+   },
+   {
+    "driverId": "max-verstappen",
+    "grid": 21.0,
+    "team_points": 28.8,
+    "nb_grid_min": 5.0,
+    "nb_grid_p05": 6.950000000000001,
+    "nb_grid_median": 14.0,
+    "nb_grid_p95": 22.0,
+    "nb_grid_max": 24.0,
+    "nb_grid_sd": 4.92791791733588,
+    "nb_team_points_mean": 25.289,
+    "prediction": 9.2
+   },
+   {
+    "driverId": "sergio-perez",
+    "grid": 22.0,
+    "team_points": 0.0,
+    "nb_grid_min": 15.0,
+    "nb_grid_p05": 17.0,
+    "nb_grid_median": 20.0,
+    "nb_grid_p95": 24.0,
+    "nb_grid_max": 24.0,
+    "nb_grid_sd": 1.971541275246349,
+    "nb_team_points_mean": 0.034,
+    "prediction": 18.64
+   }
+  ],
+  "grid_sd_all": 6.1911185570500535,
+  "nb_grid_sd_mean": 2.789719124109373,
+  "past_starts_used_by_any_driver": 2656
+ },
+ "rf_group_permutation_pts": {
+  "weekend": 9.419402434352074,
+  "team": 11.293729139690832,
+  "driver": 0.2105965759227324
+ },
+ "rf_pair_acc_2020_2025": 0.7729344493246043,
+ "modelA_group_permutation_pts": {
+  "weekend": 17.96981791702832,
+  "car": 4.942824219454049
+ },
+ "modelA_score_order_pair_acc_2026": 0.8087016574585635
+}

@@ -1,0 +1,1449 @@
+{
+ "name": "Logistic regression",
+ "family": "Logistic models",
+ "cv": [
+  {
+   "params": {
+    "C": 0.0001
+   },
+   "cv_pair_acc": 0.764738765856805
+  },
+  {
+   "params": {
+    "C": 0.00031622776601683794
+   },
+   "cv_pair_acc": 0.7651687809073318
+  },
+  {
+   "params": {
+    "C": 0.001
+   },
+   "cv_pair_acc": 0.7686519028165986
+  },
+  {
+   "params": {
+    "C": 0.0031622776601683794
+   },
+   "cv_pair_acc": 0.7698129434530209
+  },
+  {
+   "params": {
+    "C": 0.01
+   },
+   "cv_pair_acc": 0.7700279509782842
+  },
+  {
+   "params": {
+    "C": 0.03162277660168379
+   },
+   "cv_pair_acc": 0.7711029886046011
+  },
+  {
+   "params": {
+    "C": 0.1
+   },
+   "cv_pair_acc": 0.7708879810793378
+  },
+  {
+   "params": {
+    "C": 0.31622776601683794
+   },
+   "cv_pair_acc": 0.7701569554934423
+  },
+  {
+   "params": {
+    "C": 1.0
+   },
+   "cv_pair_acc": 0.7698989464631262
+  },
+  {
+   "params": {
+    "C": 3.1622776601683795
+   },
+   "cv_pair_acc": 0.7697699419479682
+  },
+  {
+   "params": {
+    "C": 10.0
+   },
+   "cv_pair_acc": 0.7697699419479682
+  },
+  {
+   "params": {
+    "C": 31.622776601683793
+   },
+   "cv_pair_acc": 0.7697269404429155
+  },
+  {
+   "params": {
+    "C": 100.0
+   },
+   "cv_pair_acc": 0.7697269404429155
+  }
+ ],
+ "best": {
+  "C": 0.03162277660168379
+ },
+ "per_race": [
+  {
+   "raceId": 1019,
+   "right": 122,
+   "pairs": 169,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 1
+  },
+  {
+   "raceId": 1020,
+   "right": 134,
+   "pairs": 187,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 2
+  },
+  {
+   "raceId": 1021,
+   "right": 144,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 3
+  },
+  {
+   "raceId": 1022,
+   "right": 125,
+   "pairs": 170,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 4
+  },
+  {
+   "raceId": 1023,
+   "right": 154,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 5
+  },
+  {
+   "raceId": 1024,
+   "right": 164,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 6
+  },
+  {
+   "raceId": 1025,
+   "right": 147,
+   "pairs": 170,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 7
+  },
+  {
+   "raceId": 1026,
+   "right": 119,
+   "pairs": 184,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 8
+  },
+  {
+   "raceId": 1027,
+   "right": 113,
+   "pairs": 162,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 9
+  },
+  {
+   "raceId": 1028,
+   "right": 134,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 10
+  },
+  {
+   "raceId": 1029,
+   "right": 114,
+   "pairs": 180,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 11
+  },
+  {
+   "raceId": 1030,
+   "right": 154,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 12
+  },
+  {
+   "raceId": 1031,
+   "right": 121,
+   "pairs": 180,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 13
+  },
+  {
+   "raceId": 1032,
+   "right": 150,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 14
+  },
+  {
+   "raceId": 1033,
+   "right": 145,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 15
+  },
+  {
+   "raceId": 1034,
+   "right": 128,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 16
+  },
+  {
+   "raceId": 1035,
+   "right": 172,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2020,
+   "round": 17
+  },
+  {
+   "raceId": 1036,
+   "right": 154,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 1
+  },
+  {
+   "raceId": 1037,
+   "right": 152,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 2
+  },
+  {
+   "raceId": 1038,
+   "right": 170,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 3
+  },
+  {
+   "raceId": 1039,
+   "right": 168,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 4
+  },
+  {
+   "raceId": 1040,
+   "right": 138,
+   "pairs": 171,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 5
+  },
+  {
+   "raceId": 1041,
+   "right": 122,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 6
+  },
+  {
+   "raceId": 1042,
+   "right": 160,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 7
+  },
+  {
+   "raceId": 1043,
+   "right": 160,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 8
+  },
+  {
+   "raceId": 1044,
+   "right": 164,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 9
+  },
+  {
+   "raceId": 1045,
+   "right": 141,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 10
+  },
+  {
+   "raceId": 1046,
+   "right": 87,
+   "pairs": 169,
+   "scorers": 5,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 11
+  },
+  {
+   "raceId": 1047,
+   "right": 146,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 12
+  },
+  {
+   "raceId": 1048,
+   "right": 165,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 13
+  },
+  {
+   "raceId": 1049,
+   "right": 104,
+   "pairs": 150,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 14
+  },
+  {
+   "raceId": 1050,
+   "right": 142,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 15
+  },
+  {
+   "raceId": 1051,
+   "right": 152,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 16
+  },
+  {
+   "raceId": 1052,
+   "right": 147,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 17
+  },
+  {
+   "raceId": 1053,
+   "right": 150,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 18
+  },
+  {
+   "raceId": 1054,
+   "right": 151,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 19
+  },
+  {
+   "raceId": 1055,
+   "right": 143,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 20
+  },
+  {
+   "raceId": 1056,
+   "right": 142,
+   "pairs": 180,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 21
+  },
+  {
+   "raceId": 1057,
+   "right": 132,
+   "pairs": 165,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2021,
+   "round": 22
+  },
+  {
+   "raceId": 1058,
+   "right": 119,
+   "pairs": 190,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 1
+  },
+  {
+   "raceId": 1059,
+   "right": 119,
+   "pairs": 147,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 2
+  },
+  {
+   "raceId": 1060,
+   "right": 126,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 3
+  },
+  {
+   "raceId": 1061,
+   "right": 114,
+   "pairs": 189,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 4
+  },
+  {
+   "raceId": 1062,
+   "right": 134,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 5
+  },
+  {
+   "raceId": 1063,
+   "right": 143,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 6
+  },
+  {
+   "raceId": 1064,
+   "right": 156,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 7
+  },
+  {
+   "raceId": 1065,
+   "right": 129,
+   "pairs": 184,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 8
+  },
+  {
+   "raceId": 1066,
+   "right": 140,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 9
+  },
+  {
+   "raceId": 1067,
+   "right": 116,
+   "pairs": 175,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 10
+  },
+  {
+   "raceId": 1068,
+   "right": 140,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 11
+  },
+  {
+   "raceId": 1069,
+   "right": 147,
+   "pairs": 184,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 12
+  },
+  {
+   "raceId": 1070,
+   "right": 144,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 13
+  },
+  {
+   "raceId": 1071,
+   "right": 135,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 14
+  },
+  {
+   "raceId": 1072,
+   "right": 164,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 15
+  },
+  {
+   "raceId": 1073,
+   "right": 130,
+   "pairs": 184,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 16
+  },
+  {
+   "raceId": 1074,
+   "right": 131,
+   "pairs": 175,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 17
+  },
+  {
+   "raceId": 1075,
+   "right": 144,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 18
+  },
+  {
+   "raceId": 1076,
+   "right": 129,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 19
+  },
+  {
+   "raceId": 1077,
+   "right": 161,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 20
+  },
+  {
+   "raceId": 1078,
+   "right": 137,
+   "pairs": 187,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 21
+  },
+  {
+   "raceId": 1079,
+   "right": 152,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2022,
+   "round": 22
+  },
+  {
+   "raceId": 1080,
+   "right": 116,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 1
+  },
+  {
+   "raceId": 1081,
+   "right": 152,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 2
+  },
+  {
+   "raceId": 1082,
+   "right": 120,
+   "pairs": 187,
+   "scorers": 5,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 3
+  },
+  {
+   "raceId": 1083,
+   "right": 165,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 4
+  },
+  {
+   "raceId": 1084,
+   "right": 171,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 5
+  },
+  {
+   "raceId": 1085,
+   "right": 152,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 6
+  },
+  {
+   "raceId": 1086,
+   "right": 160,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 7
+  },
+  {
+   "raceId": 1087,
+   "right": 151,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 8
+  },
+  {
+   "raceId": 1088,
+   "right": 151,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 9
+  },
+  {
+   "raceId": 1089,
+   "right": 137,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 10
+  },
+  {
+   "raceId": 1090,
+   "right": 146,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 11
+  },
+  {
+   "raceId": 1091,
+   "right": 135,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 12
+  },
+  {
+   "raceId": 1092,
+   "right": 132,
+   "pairs": 187,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 13
+  },
+  {
+   "raceId": 1093,
+   "right": 144,
+   "pairs": 171,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 14
+  },
+  {
+   "raceId": 1094,
+   "right": 120,
+   "pairs": 168,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 15
+  },
+  {
+   "raceId": 1095,
+   "right": 144,
+   "pairs": 180,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 16
+  },
+  {
+   "raceId": 1096,
+   "right": 123,
+   "pairs": 170,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 17
+  },
+  {
+   "raceId": 1097,
+   "right": 104,
+   "pairs": 180,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 18
+  },
+  {
+   "raceId": 1098,
+   "right": 144,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 19
+  },
+  {
+   "raceId": 1099,
+   "right": 118,
+   "pairs": 161,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 20
+  },
+  {
+   "raceId": 1100,
+   "right": 140,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 21
+  },
+  {
+   "raceId": 1101,
+   "right": 162,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2023,
+   "round": 22
+  },
+  {
+   "raceId": 1102,
+   "right": 162,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 1
+  },
+  {
+   "raceId": 1103,
+   "right": 153,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 2
+  },
+  {
+   "raceId": 1104,
+   "right": 115,
+   "pairs": 170,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 3
+  },
+  {
+   "raceId": 1105,
+   "right": 165,
+   "pairs": 187,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 4
+  },
+  {
+   "raceId": 1106,
+   "right": 149,
+   "pairs": 187,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 5
+  },
+  {
+   "raceId": 1107,
+   "right": 150,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 6
+  },
+  {
+   "raceId": 1108,
+   "right": 169,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 7
+  },
+  {
+   "raceId": 1109,
+   "right": 154,
+   "pairs": 184,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 8
+  },
+  {
+   "raceId": 1110,
+   "right": 130,
+   "pairs": 180,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 9
+  },
+  {
+   "raceId": 1111,
+   "right": 176,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 10
+  },
+  {
+   "raceId": 1112,
+   "right": 140,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 11
+  },
+  {
+   "raceId": 1113,
+   "right": 128,
+   "pairs": 171,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 12
+  },
+  {
+   "raceId": 1114,
+   "right": 176,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 13
+  },
+  {
+   "raceId": 1115,
+   "right": 162,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 14
+  },
+  {
+   "raceId": 1116,
+   "right": 169,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 15
+  },
+  {
+   "raceId": 1117,
+   "right": 160,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 16
+  },
+  {
+   "raceId": 1118,
+   "right": 139,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 17
+  },
+  {
+   "raceId": 1119,
+   "right": 164,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 18
+  },
+  {
+   "raceId": 1120,
+   "right": 148,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 19
+  },
+  {
+   "raceId": 1121,
+   "right": 146,
+   "pairs": 187,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 20
+  },
+  {
+   "raceId": 1122,
+   "right": 101,
+   "pairs": 150,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 21
+  },
+  {
+   "raceId": 1123,
+   "right": 151,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 22
+  },
+  {
+   "raceId": 1124,
+   "right": 135,
+   "pairs": 180,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 23
+  },
+  {
+   "raceId": 1125,
+   "right": 139,
+   "pairs": 187,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2024,
+   "round": 24
+  },
+  {
+   "raceId": 1126,
+   "right": 125,
+   "pairs": 175,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 1
+  },
+  {
+   "raceId": 1127,
+   "right": 115,
+   "pairs": 184,
+   "scorers": 5,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 2
+  },
+  {
+   "raceId": 1128,
+   "right": 176,
+   "pairs": 190,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 3
+  },
+  {
+   "raceId": 1129,
+   "right": 158,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 4
+  },
+  {
+   "raceId": 1130,
+   "right": 158,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 5
+  },
+  {
+   "raceId": 1131,
+   "right": 160,
+   "pairs": 184,
+   "scorers": 10,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 6
+  },
+  {
+   "raceId": 1132,
+   "right": 151,
+   "pairs": 189,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 7
+  },
+  {
+   "raceId": 1133,
+   "right": 149,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 8
+  },
+  {
+   "raceId": 1134,
+   "right": 114,
+   "pairs": 170,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 9
+  },
+  {
+   "raceId": 1135,
+   "right": 135,
+   "pairs": 189,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 10
+  },
+  {
+   "raceId": 1136,
+   "right": 114,
+   "pairs": 168,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 11
+  },
+  {
+   "raceId": 1137,
+   "right": 102,
+   "pairs": 165,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 12
+  },
+  {
+   "raceId": 1138,
+   "right": 159,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 13
+  },
+  {
+   "raceId": 1139,
+   "right": 161,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 14
+  },
+  {
+   "raceId": 1140,
+   "right": 93,
+   "pairs": 189,
+   "scorers": 5,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 15
+  },
+  {
+   "raceId": 1141,
+   "right": 140,
+   "pairs": 171,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 16
+  },
+  {
+   "raceId": 1142,
+   "right": 147,
+   "pairs": 190,
+   "scorers": 9,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 17
+  },
+  {
+   "raceId": 1143,
+   "right": 164,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 18
+  },
+  {
+   "raceId": 1144,
+   "right": 155,
+   "pairs": 190,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 19
+  },
+  {
+   "raceId": 1145,
+   "right": 147,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 20
+  },
+  {
+   "raceId": 1146,
+   "right": 133,
+   "pairs": 187,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 21
+  },
+  {
+   "raceId": 1147,
+   "right": 124,
+   "pairs": 180,
+   "scorers": 6,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 22
+  },
+  {
+   "raceId": 1148,
+   "right": 139,
+   "pairs": 189,
+   "scorers": 8,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 23
+  },
+  {
+   "raceId": 1149,
+   "right": 147,
+   "pairs": 190,
+   "scorers": 7,
+   "test": "2020-2025",
+   "year": 2025,
+   "round": 24
+  },
+  {
+   "raceId": 1150,
+   "right": 150,
+   "pairs": 184,
+   "scorers": 7,
+   "test": "2026",
+   "year": 2026,
+   "round": 1
+  },
+  {
+   "raceId": 1151,
+   "right": 122,
+   "pairs": 150,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 2
+  },
+  {
+   "raceId": 1152,
+   "right": 201,
+   "pairs": 230,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 3
+  },
+  {
+   "raceId": 1153,
+   "right": 170,
+   "pairs": 225,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 4
+  },
+  {
+   "raceId": 1154,
+   "right": 143,
+   "pairs": 200,
+   "scorers": 6,
+   "test": "2026",
+   "year": 2026,
+   "round": 5
+  },
+  {
+   "raceId": 1155,
+   "right": 142,
+   "pairs": 216,
+   "scorers": 6,
+   "test": "2026",
+   "year": 2026,
+   "round": 6
+  },
+  {
+   "raceId": 1156,
+   "right": 183,
+   "pairs": 221,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 7
+  },
+  {
+   "raceId": 1157,
+   "right": 207,
+   "pairs": 225,
+   "scorers": 10,
+   "test": "2026",
+   "year": 2026,
+   "round": 8
+  },
+  {
+   "raceId": 1158,
+   "right": 174,
+   "pairs": 230,
+   "scorers": 7,
+   "test": "2026",
+   "year": 2026,
+   "round": 9
+  },
+  {
+   "raceId": 1159,
+   "right": 192,
+   "pairs": 228,
+   "scorers": 7,
+   "test": "2026",
+   "year": 2026,
+   "round": 10
+  },
+  {
+   "raceId": 1160,
+   "right": 188,
+   "pairs": 228,
+   "scorers": 9,
+   "test": "2026",
+   "year": 2026,
+   "round": 11
+  },
+  {
+   "raceId": 1161,
+   "right": 179,
+   "pairs": 221,
+   "scorers": 7,
+   "test": "2026",
+   "year": 2026,
+   "round": 12
+  },
+  {
+   "raceId": 1162,
+   "right": 187,
+   "pairs": 228,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 13
+  },
+  {
+   "raceId": 1163,
+   "right": 191,
+   "pairs": 225,
+   "scorers": 9,
+   "test": "2026",
+   "year": 2026,
+   "round": 14
+  },
+  {
+   "raceId": 1164,
+   "right": 149,
+   "pairs": 216,
+   "scorers": 6,
+   "test": "2026",
+   "year": 2026,
+   "round": 15
+  },
+  {
+   "raceId": 1165,
+   "right": 178,
+   "pairs": 230,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 16
+  },
+  {
+   "raceId": 1166,
+   "right": 195,
+   "pairs": 228,
+   "scorers": 8,
+   "test": "2026",
+   "year": 2026,
+   "round": 17
+  },
+  {
+   "raceId": 1167,
+   "right": 205,
+   "pairs": 228,
+   "scorers": 10,
+   "test": "2026",
+   "year": 2026,
+   "round": 18
+  },
+  {
+   "raceId": 1168,
+   "right": 171,
+   "pairs": 221,
+   "scorers": 7,
+   "test": "2026",
+   "year": 2026,
+   "round": 19
+  },
+  {
+   "raceId": 1169,
+   "right": 173,
+   "pairs": 210,
+   "scorers": 9,
+   "test": "2026",
+   "year": 2026,
+   "round": 20
+  }
+ ],
+ "seconds": 17.1
+}
