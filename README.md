@@ -62,7 +62,5 @@ Every random step has a fixed seed. The results files are committed, so each ste
 
 `GUIDE.md` and `TODO.md` describe the October version.
 
-## Use of AI
 
-The code, the website and the organisation of this repository were written with Claude (Anthropic, Claude Code),
-at our direction. The report's declaration gives the details.
+
